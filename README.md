@@ -97,8 +97,7 @@ erDiagram
 
 1. Clone repository ini
    ```bash
-   git clone https://github.com/putuyunda234-lang/ecotrack.git
-   cd ecotrack
+   git clone https://github.com/putudicky/ecotrack.git
    ```
 
 2. Install dependency PHP dan JavaScript
